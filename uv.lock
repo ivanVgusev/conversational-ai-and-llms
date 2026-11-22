@@ -546,6 +546,7 @@ dependencies = [
     { name = "nltk" },
     { name = "numpy" },
     { name = "pandas" },
+    { name = "qdrant-edge-py" },
     { name = "scikit-learn" },
     { name = "sentence-transformers" },
     { name = "sentencepiece" },
@@ -564,6 +565,7 @@ requires-dist = [
     { name = "nltk", specifier = ">=3.10.3" },
     { name = "numpy", specifier = "==1.26.4" },
     { name = "pandas", specifier = "==2.2.2" },
+    { name = "qdrant-edge-py", specifier = ">=0.9.0" },
     { name = "scikit-learn", specifier = "==1.4.2" },
     { name = "sentence-transformers", specifier = ">=3.1.1" },
     { name = "sentencepiece", specifier = ">=0.2.2" },
@@ -2270,6 +2272,29 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/97/64/e22094c5555e550b6450ecfcceb6a1205d893d9a18ae27764c8c45acfb16/pyzmq-27.2.0-pp311-pypy311_pp73-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:679b5b1dde326a921ea2c9ec1f9ea3115bfe1b4735779bbc6eb0473a0ed93f71", size = 614492, upload-time = "2026-08-20T19:08:06.487Z" },
     { url = "https://files.pythonhosted.org/packages/d2/28/5b1042899caed18278c56d54a502f5254d463afe8aea1acbecc98e053391/pyzmq-27.2.0-pp311-pypy311_pp73-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:f5c6d8744d10b5e1eadd90a7c58f8546acf6bf680ee463f7e6ada09ad6c9f802", size = 780574, upload-time = "2026-08-20T19:08:07.987Z" },
     { url = "https://files.pythonhosted.org/packages/77/a3/f134603a671c114c6b56eb912bba890f09e2d43b8a28d243be5a5507cf2f/pyzmq-27.2.0-pp311-pypy311_pp73-win_amd64.whl", hash = "sha256:3ee8dd7031d5e23f632e0e7eee67183ca7d2536e0de35dc1e5d69f3471a791e8", size = 553961, upload-time = "2026-08-20T19:08:09.651Z" },
+]
+
+[[package]]
+name = "qdrant-edge-py"
+version = "0.9.0"
+source = { registry = "https://pypi.org/simple" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/39/8c/e059cdf79b9d3e2f797a6af13f1a22cb21ce5f39013d884e3835de5076de/qdrant_edge_py-0.9.0-cp310-abi3-macosx_10_12_x86_64.whl", hash = "sha256:d6b11f36455450a4215d7b528cce44be8cd19bf9f974738c864632967b536f51", size = 12775948, upload-time = "2026-10-22T12:54:44.629Z" },
+    { url = "https://files.pythonhosted.org/packages/3b/40/54627eff9afffff3bf918b8af0319cbede0eff0205a436c173eee0094002/qdrant_edge_py-0.9.0-cp310-abi3-macosx_11_0_arm64.whl", hash = "sha256:7500651fa855462c96149a501dac4187ad9e73a91a9306ef20f827969f34ea8e", size = 11391293, upload-time = "2026-10-22T12:54:47.126Z" },
+    { url = "https://files.pythonhosted.org/packages/34/a5/7cfb5c877e418f20dec397bc09919ce1fcb7bc253f324f267e980c740dad/qdrant_edge_py-0.9.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:5ca5b0b3c0118610b8ac86b6cc962bb39fa220cc0487853a68664add7ba57c7e", size = 13832373, upload-time = "2026-10-22T12:54:49.417Z" },
+    { url = "https://files.pythonhosted.org/packages/38/b8/0e69f881da00d699483fa6d2dec19db682bbeb78706615a4d4b545397321/qdrant_edge_py-0.9.0-cp310-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:a285d655ee065d4bba81c638977098a137a3c614cdfffc4cc3974f485f72b1f2", size = 12990497, upload-time = "2026-10-22T12:54:52.009Z" },
+    { url = "https://files.pythonhosted.org/packages/30/75/0aa96e41a9e8c0e7c054e940d815ef53d7c9d0c71ce4d350ac65102eac3b/qdrant_edge_py-0.9.0-cp310-abi3-manylinux_2_28_x86_64.whl", hash = "sha256:7bc734ea493d1f92e6b8af74bc68c4f903b2ca90593f899cd1b998cd12744da4", size = 13843316, upload-time = "2026-10-22T12:54:54.7Z" },
+    { url = "https://files.pythonhosted.org/packages/b4/44/43d7efb72a39fe5bb87926d99334d13524f9d52db090ba8471d91d3ad34b/qdrant_edge_py-0.9.0-cp310-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:b4757eaad2ec37f42fa3626881f66d13551b2dc20fee0cd9bc032b8abd54a900", size = 13184713, upload-time = "2026-10-22T12:54:57.289Z" },
+    { url = "https://files.pythonhosted.org/packages/24/34/cb4586e179425b1a81b642e0aefddf1f3e386a8b4e4a8fa9105da228d358/qdrant_edge_py-0.9.0-cp310-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:d1ec708b3806fcd18b664e6262422e8ef216ce16e76105075ae8e921671459c7", size = 14071841, upload-time = "2026-10-22T12:54:59.928Z" },
+    { url = "https://files.pythonhosted.org/packages/56/1d/9a5b31feccfcfd2542c1a6ac1221b258afadc50353f780d8ff62e23dd562/qdrant_edge_py-0.9.0-cp310-abi3-win_amd64.whl", hash = "sha256:78bafbe31a7f24a6e8428626b37408b4bbdf4c8a1e1044b102ace6a14d6b4d8c", size = 12624322, upload-time = "2026-10-22T12:55:02.48Z" },
+    { url = "https://files.pythonhosted.org/packages/25/51/b97a8bd26000ba5a6c346ae424b0da931adbb432e4162b603b78c3a17a29/qdrant_edge_py-0.9.0-pp311-pypy311_pp73-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:0a3e8785acf3b274f18aaff9b1b7579abe923bf407a05e4f20887ca8565d9ed1", size = 13861541, upload-time = "2026-10-22T12:55:05.399Z" },
+    { url = "https://files.pythonhosted.org/packages/7d/bb/a6fe20b735c596e4c9be96261bd3ed12191d677f758388268f3cd729e873/qdrant_edge_py-0.9.0-pp311-pypy311_pp73-manylinux_2_28_aarch64.whl", hash = "sha256:cddb6866fee5ebe9f63ab61d6feef3e40615fa255b7225c8ba43f13c29c170d0", size = 13057316, upload-time = "2026-10-22T12:55:08.167Z" },
+    { url = "https://files.pythonhosted.org/packages/bf/8c/bc62b771ce19e7408feb0df8546a7ad29b950a1dc6aab6857df0d506b3d2/qdrant_edge_py-0.9.0-pp311-pypy311_pp73-manylinux_2_28_x86_64.whl", hash = "sha256:39124d67144922ca6ed5389d58148ad40632e5f50a8bd1e5eec6771f7a9c7cad", size = 13870718, upload-time = "2026-10-22T12:55:10.51Z" },
+    { url = "https://files.pythonhosted.org/packages/56/a3/57c94bbc22d6e49a80bfce1e0b973a5c480ed346b6e7cc86ea0b1eeece74/qdrant_edge_py-0.9.0-pp311-pypy311_pp80-macosx_10_12_x86_64.whl", hash = "sha256:6ddc132da36342702541e1631133db601ca898332f37964e41b6bf644398b2d1", size = 12805821, upload-time = "2026-10-22T12:55:13.095Z" },
+    { url = "https://files.pythonhosted.org/packages/b9/2c/98de2c03a59fecc8e6d1f5a8ad1fe3ee80aa191d75b8cc331d3050c6b4f0/qdrant_edge_py-0.9.0-pp311-pypy311_pp80-macosx_11_0_arm64.whl", hash = "sha256:c705f647925e541e43d7bac3ae06d8984c2b57036c0d08aff90fe748cbcdf26c", size = 11419984, upload-time = "2026-10-22T12:55:15.425Z" },
+    { url = "https://files.pythonhosted.org/packages/38/b4/9ba972a793110c42b5e54022fbdc9c46050bf0e5e327c1ce59515a0ece18/qdrant_edge_py-0.9.0-pp311-pypy311_pp80-manylinux_2_28_aarch64.whl", hash = "sha256:57ce4bc706975181e308be8460bc4e2943398b7c4d75fa73d2dcea503dc927b2", size = 13057317, upload-time = "2026-10-22T12:55:18.32Z" },
+    { url = "https://files.pythonhosted.org/packages/00/89/03109c0361d23b3d1a10a64c1a7c6bd59d53ea9b55c8b8e2043d2ce04097/qdrant_edge_py-0.9.0-pp311-pypy311_pp80-manylinux_2_28_x86_64.whl", hash = "sha256:bfc3ae15fdf47abff461344e4068ad8ad0be8cb52834038023acab67d5c4436c", size = 13870718, upload-time = "2026-10-22T12:55:20.788Z" },
+    { url = "https://files.pythonhosted.org/packages/d5/82/83f740237b9df21de37d7c546469a537937f68839c5a2733b105057e5373/qdrant_edge_py-0.9.0-pp311-pypy311_pp80-win_amd64.whl", hash = "sha256:cd2539f37ddeddf002b241bccbc110296d7fc07aee0640daebbae48bd9195d46", size = 12659666, upload-time = "2026-10-22T12:55:23.151Z" },
 ]
 
 [[package]]
