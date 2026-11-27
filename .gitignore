@@ -9,3 +9,4 @@ lab2_phrase_predictor/decoder_finetuned
 lab2_phrase_predictor/encoder_decoder_finetuned
 
 lab3_qa/qa/results
+lab4_vec/qdrant-edge-directory

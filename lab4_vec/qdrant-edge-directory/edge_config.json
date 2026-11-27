@@ -1,1 +1,1 @@
-{"vectors":{"embedding":{"size":4,"distance":"Cosine"}},"sparse_vectors":{}}
+{"on_disk_payload":true,"payload_memory":"cold","vectors":{"vector":{"size":384,"distance":"Cosine"}},"sparse_vectors":{}}
