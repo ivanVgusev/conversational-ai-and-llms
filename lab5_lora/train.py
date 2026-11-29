@@ -22,7 +22,8 @@ from trl import SFTConfig, SFTTrainer
 
 RANDOM_SEED = 42
 
-NUM_TRAIN_EPOCHS = 3
+DATASET_LIMIT = 20000
+NUM_TRAIN_EPOCHS = 10
 
 
 # In[3]:
@@ -81,9 +82,15 @@ model
 
 
 dataset = load_dataset("Mitchins/gruk-sft")
-dataset = dataset[
-    "train"
-].shuffle(RANDOM_SEED).select(range(5000)).train_test_split(0.2, seed=RANDOM_SEED)
+
+dataset = (
+    dataset["train"]
+    .shuffle(seed=RANDOM_SEED)
+    .select(range(DATASET_LIMIT))
+    .train_test_split(test_size=0.2, seed=RANDOM_SEED)
+)
+
+dataset["test"].save_to_disk("./test")
 
 
 # In[9]:
@@ -172,7 +179,7 @@ sft_config = SFTConfig(
     num_train_epochs=NUM_TRAIN_EPOCHS,
 
     logging_dir='./logs',
-    output_dir='./gruk_qwen',
+    output_dir='./gruk_qwen/more_data_more_epochs',
     report_to='none',
 
     save_strategy="steps",
@@ -201,3 +208,4 @@ trainer = SFTTrainer(
 
 trainer.train(resume_from_checkpoint=False)
 
+trainer.save_model()
