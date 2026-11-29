@@ -10,3 +10,5 @@ lab2_phrase_predictor/encoder_decoder_finetuned
 
 lab3_qa/qa/results
 lab4_vec/qdrant-edge-directory
+
+lab5_lora/gruk_qwen
