@@ -1,0 +1,73 @@
+{
+  "builder_name": "json",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "gruk-sft",
+  "dataset_size": 164808842,
+  "description": "",
+  "download_checksums": {
+    "hf://datasets/Mitchins/gruk-sft@012b5e4ff796d88b48a619363b779924d11d2c36/data/train.jsonl": {
+      "num_bytes": 182978002,
+      "checksum": null
+    }
+  },
+  "download_size": 182978002,
+  "features": {
+    "instruction": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "response": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "type": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "source": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "bucket": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "dataset_split": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "patch_v": {
+      "_type": "Json"
+    },
+    "prompt_v": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "patch_role": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "source_stage": {
+      "dtype": "string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 347786844,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 164808842,
+      "num_examples": 247266,
+      "dataset_name": "gruk-sft"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}
