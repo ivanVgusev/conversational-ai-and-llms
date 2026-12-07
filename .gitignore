@@ -12,3 +12,5 @@ lab3_qa/qa/results
 lab4_vec/qdrant-edge-directory
 
 lab5_lora/gruk_qwen
+
+lab6_agents/.env
